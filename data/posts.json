@@ -175,44 +175,6 @@
     "en_translated": true
   },
   {
-    "slug": "multiple-choice-sporsmal",
-    "title": "Multiple choice-spørsmål",
-    "title_en": "Multiple-Choice Questions",
-    "date": "2024-12-18",
-    "categories": [
-      {
-        "name": "Undervisningsaktiviteter",
-        "slug": "undervisningsaktiviteter"
-      }
-    ],
-    "subcategories": [
-      {
-        "name": "Samfunnsfag",
-        "slug": "samfunnsfag"
-      },
-      {
-        "name": "Fremmedspråk",
-        "slug": "fremmedsprak"
-      },
-      {
-        "name": "Naturfag",
-        "slug": "naturfag"
-      },
-      {
-        "name": "Matematikk",
-        "slug": "matematikk"
-      },
-      {
-        "name": "Starter",
-        "slug": "starter"
-      }
-    ],
-    "image": "/multiple-choice-sporsmal/tile-multiple-choice-sporsmal.png",
-    "excerpt": "Bruk språkmodellen til å lage riktige og gale svar til multiple choice-prøver.",
-    "excerpt_en": "Use the language model to generate correct and incorrect answers for multiple-choice tests.",
-    "en_translated": true
-  },
-  {
     "slug": "programmering-med-ki",
     "title": "Programmering med KI",
     "title_en": "Programming with AI",
